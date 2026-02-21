@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hvilken type person er du?</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    margin:0;
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    background:white;
+    color:black;
+    font-size:16px;
+    margin:10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.result{
+    margin-top:30px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.ad-box{
+    margin-top:40px;
+    background:rgba(0,0,0,0.3);
+    padding:15px;
+    border-radius:10px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🔥 Hvilken type vinner er du?</h1>
+    <p>Svar på spørsmålet under:</p>
+
+    <h2>Hva gjør du når du feiler?</h2>
+
+    <button onclick="result('fighter')">Prøver igjen 🔥</button>
+    <button onclick="result('giverup')">Gir opp 😴</button>
+
+    <div class="result" id="result"></div>
+
+    <div class="ad-box">
+        📢 Her legger du Google AdSense kode
+        <br><br>
+        💰 Eller affiliate link her
+    </div>
+</div>
+
+<script>
+function result(type){
+    let text = "";
+
+    if(type === "fighter"){
+        text = "🔥 Du er en ekte vinner! Del denne testen med en venn!";
+    } else {
+        text = "⚡ Du har potensial – men må jobbe med disiplin!";
+    }
+
+    document.getElementById("result").textContent = text;
+}
+</script>
+
+</body>
+</html>
